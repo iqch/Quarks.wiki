@@ -1,5 +1,3 @@
-
-<strong>Quarks mediawiki</strong>
 == Основные Положения ==
 
 
